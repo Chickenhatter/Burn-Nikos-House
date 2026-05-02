@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dhmh4ysrfxu1u"]
+
+[ext_resource type="Texture2D" uid="uid://bxknifs6c84pn" path="res://assets/t/Untitled716_20260503075225.png" id="1_cjnew"]
+[ext_resource type="Script" uid="uid://x1yjja1t8h5m" path="res://edsed.gd" id="1_goadl"]
+[ext_resource type="Texture2D" uid="uid://q4eyduof4bht" path="res://assets/tilelayers/images.png" id="3_2bjoa"]
+
+[node name="Node2D" type="Node2D" unique_id=2140474784]
+position = Vector2(1, 0)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1388627348]
+script = ExtResource("1_goadl")
+
+[node name="Button" type="Button" parent="Node2D" unique_id=713305370]
+offset_left = -203.0
+offset_top = -138.0
+offset_right = 201.0
+offset_bottom = 135.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=704980657]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_cjnew")
+
+[node name="Camera2D" type="Camera2D" parent="Node2D" unique_id=171178922]
+zoom = Vector2(3, 3)
+
+[node name="Images" type="Sprite2D" parent="." unique_id=1451381147]
+self_modulate = Color(1, 1, 1, 0)
+z_index = 1
+position = Vector2(219.75002, 103.99999)
+scale = Vector2(4.211111, 2.3288887)
+texture = ExtResource("3_2bjoa")
+
+[connection signal="pressed" from="Node2D/Button" to="Node2D" method="_on_button_pressed"]

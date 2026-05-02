@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://vbg46xwngohp"]
+
+[ext_resource type="Script" uid="uid://jv6f148xsrop" path="res://open.gd" id="1_ulneq"]
+[ext_resource type="Texture2D" uid="uid://q4eyduof4bht" path="res://assets/tilelayers/images.png" id="2_gggm5"]
+[ext_resource type="Texture2D" uid="uid://b7s34l0oy8vhs" path="res://assets/special/burn tell.png" id="3_psf0h"]
+
+[node name="Node2D" type="Node2D" unique_id=1769872537]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=800490270]
+script = ExtResource("1_ulneq")
+
+[node name="Camera2D" type="Camera2D" parent="Node2D" unique_id=1634947466]
+position = Vector2(346, 219)
+zoom = Vector2(3, 3)
+
+[node name="Images" type="Sprite2D" parent="." unique_id=1149420606]
+z_index = 1
+position = Vector2(391.25, 196.25)
+scale = Vector2(2.6866667, 1.5088888)
+texture = ExtResource("2_gggm5")
+
+[node name="BurnTell" type="Sprite2D" parent="." unique_id=1589016913]
+position = Vector2(347, 221)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_psf0h")

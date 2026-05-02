@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cc747vsay6orf"]
+
+[ext_resource type="AudioStream" uid="uid://d7q66d57txi2" path="res://assets/t/cekketto-pensilvania-474863.mp3" id="1_3h6ak"]
+
+[node name="Node2D" type="Node2D" unique_id=574578855]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=462041034]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Node2D" unique_id=2059687136]
+stream = ExtResource("1_3h6ak")
+autoplay = true
+parameters/looping = true

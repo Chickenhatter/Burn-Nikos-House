@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dblfkx26oq2xu"]
+
+[ext_resource type="Script" uid="uid://8a2twnpnv8s7" path="res://endng.gd" id="1_lt2ag"]
+[ext_resource type="Texture2D" uid="uid://dvxckjweauf5y" path="res://assets/t/Screenshot 2026-05-03 025639.png" id="1_n735c"]
+[ext_resource type="Texture2D" uid="uid://q4eyduof4bht" path="res://assets/tilelayers/images.png" id="3_75yvt"]
+
+[node name="Node2D" type="Node2D" unique_id=1310451223]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1136398311]
+script = ExtResource("1_lt2ag")
+
+[node name="Camera2D" type="Camera2D" parent="Node2D" unique_id=1062722380]
+position = Vector2(346, 219)
+zoom = Vector2(3, 3)
+
+[node name="Screenshot20260503025639" type="Sprite2D" parent="." unique_id=930890426]
+position = Vector2(344, 217)
+scale = Vector2(2, 2)
+texture = ExtResource("1_n735c")
+
+[node name="Images" type="Sprite2D" parent="." unique_id=1689919250]
+position = Vector2(391.25, 196.25)
+scale = Vector2(2.6866667, 1.5088888)
+texture = ExtResource("3_75yvt")
